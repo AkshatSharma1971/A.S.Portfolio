@@ -280,6 +280,33 @@ html{scroll-behavior:auto;-webkit-text-size-adjust:100%}
 /* panel headings keep clear of the Close button */
 .sk-t,.slide h3{margin-right:96px}.sk-cat{margin-right:96px}
 .photo .shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+/* ===== Hero (landing): use the whole screen ===== */
+.wrap{max-width:none;padding:clamp(36px,6.5vh,84px) clamp(22px,4vw,84px) clamp(64px,10vh,120px)}
+.boundary{height:clamp(60px,10vh,120px)}
+@media (min-width:820px){.wrap{grid-template-columns:1.2fr .8fr;gap:clamp(16px,2.4vw,48px)}.bio{max-width:none;font-size:clamp(17px,1.45vw,32px);line-height:1.65}.name{margin-bottom:clamp(20px,3.5vh,44px)}}
+/* ===== Skills folder redesign: obsidian body, spectral rim light, glowing interior, fanned holo albums ===== */
+.fd-back,.fd-lid .out,.fd-pocket{border:2px solid transparent;background:linear-gradient(160deg,#252852 0%,#0e1026 42%,#171a3a 100%) padding-box,conic-gradient(from 200deg at 50% 50%,#ff8a3c,#ff4fa0,#8f6bff,#3fc2ff,#ff8a3c) border-box;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),inset 0 -40px 80px rgba(0,0,0,.55),0 0 40px rgba(143,107,255,.22)}
+.fd-back .tab{border:2px solid transparent;border-bottom:0;background:linear-gradient(#1d2046,#161935) padding-box,linear-gradient(90deg,#ff8a3c,#ff4fa0,#8f6bff) border-box}
+.fd-lid .out::before,.fd-pocket::before{border-color:rgba(255,255,255,.13)}
+.fd-lid .out::after{background:linear-gradient(115deg,transparent 28%,rgba(255,255,255,.2) 42%,transparent 56%),radial-gradient(60% 50% at 18% 100%,rgba(255,120,60,.3),transparent 70%),radial-gradient(60% 50% at 88% 100%,rgba(80,170,255,.28),transparent 70%)}
+.fd-lid .in{background:linear-gradient(180deg,#0f1128,#2a2e5e);box-shadow:inset 0 0 70px rgba(143,107,255,.4)}
+.fd-lid .plate{left:44px;bottom:34px;padding:0;border-radius:0;box-shadow:none;font:800 84px/.9 'Big Shoulders Display','Arial Narrow',Impact,sans-serif;letter-spacing:.03em;background:linear-gradient(90deg,#ffb067,#ff5fa0 45%,#8f6bff 75%,#4fc3ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 14px rgba(255,120,160,.35))}
+.fd-side{background:linear-gradient(#1a1d40,#090a1a)}
+.fd-bot{background:linear-gradient(90deg,#ff8a3c,#ff4fa0,#8f6bff,#3fc2ff);box-shadow:0 0 50px rgba(143,107,255,.55)}
+.fd-shadow{background:radial-gradient(closest-side,rgba(0,0,0,.85),rgba(110,80,235,.5) 62%,transparent)}
+.fd-glow{left:6%;right:6%;top:-6%;bottom:8%;border-radius:40%;background:radial-gradient(60% 55% at 50% 75%,rgba(255,176,103,.62),rgba(143,107,255,.4) 48%,transparent 74%);filter:blur(14px);transform:translateZ(-18px);opacity:calc(var(--o)*.95)}
+.fd-beam{left:16%;right:16%;bottom:55%;height:125%;background:linear-gradient(to top,rgba(200,160,255,.42),transparent);filter:blur(20px);transform:translateZ(-16px);opacity:calc(var(--o)*.7);clip-path:polygon(16% 100%,84% 100%,100% 0,0 0)}
+.fd-sparks{inset:0;opacity:var(--o)}
+.fd-sparks i{position:absolute;bottom:42%;width:4px;height:4px;border-radius:50%;background:#fff;box-shadow:0 0 10px 2px rgba(255,170,110,.8);animation:spark 5s linear infinite}
+.fd-sparks i:nth-child(1){left:14%;animation-delay:-.4s}.fd-sparks i:nth-child(2){left:27%;animation-delay:-2.1s;box-shadow:0 0 10px 2px rgba(120,190,255,.85)}.fd-sparks i:nth-child(3){left:40%;animation-delay:-3.3s}.fd-sparks i:nth-child(4){left:54%;animation-delay:-1.2s;box-shadow:0 0 10px 2px rgba(255,100,190,.85)}.fd-sparks i:nth-child(5){left:66%;animation-delay:-4.1s;box-shadow:0 0 10px 2px rgba(120,190,255,.85)}.fd-sparks i:nth-child(6){left:79%;animation-delay:-2.8s}.fd-sparks i:nth-child(7){left:90%;animation-delay:-.9s;box-shadow:0 0 10px 2px rgba(255,100,190,.85)}
+@keyframes spark{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:1}100%{transform:translateY(-300px) scale(1);opacity:0}}
+.sleeve{box-shadow:0 18px 38px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.18),0 0 28px hsl(var(--h) 90% 55%/.38)}
+.sleeve::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:conic-gradient(from 200deg at 30% 20%,rgba(255,120,60,0),rgba(255,255,255,.3),rgba(80,170,255,0) 40%,rgba(255,80,160,.24) 70%,rgba(255,120,60,0));mix-blend-mode:screen;opacity:.5;transition:opacity .4s}
+.alb-in:hover .sleeve::before,.alb.sel .sleeve::before{opacity:1}
+.art::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 3px),radial-gradient(120% 80% at 15% 0%,rgba(255,255,255,.3),transparent 55%)}
+.disc{background:radial-gradient(circle,hsl(var(--h) 90% 62%) 0 9%,#0c0d1a 10% 12%,#15162a 13% 27%,transparent 28%),repeating-radial-gradient(circle,#0b0b16 0 2px,#1a1c30 2px 4px)}
+.alb.sel .alb-in{transform:translate3d(calc(-190px*sin(var(--r)*1deg)),calc(-190px*cos(var(--r)*1deg)),170px) scale(1.2) rotateZ(calc(var(--r)*-1deg))}
+@media (prefers-reduced-motion:reduce){.fd-sparks i{animation:none;opacity:.5}}
 /* ===== PHASE 7: QA fixes ===== */
 @media (pointer:coarse),(max-width:819px){.sx,.sk-x,.skip{min-height:44px;min-width:44px;padding-left:18px;padding-right:18px}.slide h3,.sk-t{margin-right:96px;overflow-wrap:anywhere}}
 </style>
@@ -305,10 +332,11 @@ html{scroll-behavior:auto;-webkit-text-size-adjust:100%}
   <h2 id="sk-h" class="sr">Skills</h2>
   <div class="sk-track"><div class="sk-stick">
   <div class="sk-scene"><div class="sk-shift"><div class="sk-rig">
-    <div class="fd-shadow"></div>
+    <div class="fd-shadow"></div><div class="fd-glow"></div><div class="fd-beam"></div>
     <div class="fd-back"><i class="tab"></i></div>
     <div class="fd-side l"></div><div class="fd-side r"></div><div class="fd-bot"></div>
     <div class="fd-files" role="group" aria-label="Skill files"></div>
+    <div class="fd-sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <div class="fd-pocket"></div>
     <div class="fd-lid"><div class="out"><span class="plate">Skills</span></div><div class="in"></div></div>
   </div></div><button class="fd-open" type="button" aria-label="Open the skills folder"></button></div>
@@ -794,6 +822,7 @@ function buildProfile(stage, src) {
 
 const sn = new SpaceName(land.querySelector('.name'), land.querySelector('video'), CONFIG.media.video);
 buildProfile(land.querySelector('.stage'), CONFIG.photo.src);
+{ const stg = land.querySelector('.stage'), fit = () => { if (innerWidth >= 820) stg.style.setProperty('--k', clamp(Math.min(innerHeight * .8 / 400, innerWidth * .27 / 300), .9, 3.2).toFixed(3)); else stg.style.removeProperty('--k'); }; fit(); addEventListener('resize', fit); }   // fill the hero instead of leaving empty space
 hero.root.addEventListener('cinematic-hero:phase', e => { const ph = e.detail.phase; if (ph === 'hold') { sn.pre = true; sn.go(); } if (ph === 'light') { sn.armed = true; sn.go(); } });
 
 /* Phase 1 ends on solid white. Punch an expanding hole through that light so the landing is revealed from inside it. */
@@ -865,8 +894,8 @@ class SkillsFolder {
     this.root.classList.toggle('single', single); this.side = side;
     this.cards.forEach((c, i) => {
       const r = Math.floor(i / cols), cc = i % cols, inRow = Math.min(cols, n - r * cols), alt = i % 2 ? 1 : -1, st = c.style;
-      st.setProperty('--x', ((cc - (inRow - 1) / 2) * gap).toFixed(1)); st.setProperty('--y', single ? -2 + alt * 9 : (r - (rows - 1) / 2) * 205 - 10);
-      st.setProperty('--r', single ? alt * 2.2 : 0); st.setProperty('--z', i * 3);
+      st.setProperty('--x', ((cc - (inRow - 1) / 2) * gap).toFixed(1)); const dd = cc - (inRow - 1) / 2; st.setProperty('--y', single ? -6 + dd * dd * 8 : (r - (rows - 1) / 2) * 205 - 10);
+      st.setProperty('--r', single ? dd * 6 : 0); st.setProperty('--z', i * 3);
     });
   }
   update() {   // scroll-driven: arrives (0 to .85 screen), rests closed while pinned (1.0 to 1.55), opens on further scroll (1.55 to 2.05)
